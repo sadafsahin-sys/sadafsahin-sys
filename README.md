@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there! I'm Md. Sahin Alam 👋
+**AI Automation Specialist | Python Developer | Workflow Architect**
 
-<!--
-**sadafsahin-sys/sadafsahin-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build bug-free, scalable automation workflows that save businesses 10+ hours per week.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+- **Automation:** n8n, Zapier, Make
+- **Programming:** Python
+- **AI/LLM:** OpenAI API, LangChain
+- **Databases & Tools:** Airtable, Notion, HubSpot, Google Sheets
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Key Services
+- Business Process Automation
+- AI Chatbot & Voice Agent Development
+- Lead Capture & CRM Integration
+- Custom API Development
+
+### 📈 Why Work With Me?
+- Every workflow is AI-verified before delivery.
+- Clean documentation + video walkthrough included.
+- Post-delivery support guaranteed.
+
+---
+📫 **Let's connect:**
+- [View my Fiverr Profile](https://www.fiverr.com/sadaf_sahin)
+- Feel free to message me for a FREE analysis of your workflow!
